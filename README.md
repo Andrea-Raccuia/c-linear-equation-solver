@@ -19,41 +19,22 @@ To compile the project, open your terminal in the root directory and run:
 ```bash
 make
 
-This will compile the source code and generate an executable named risolutore.
-
 ### Execution
-
 Run the executable using the following command:
-
-Bash
-
+```bash
 ./risolutore
 
 ### Cleaning Up
-
 To remove the generated executable and clean up your workspace, run:
-Bash
-
+```bash
 make clean
 
-### 📋 Usage & Formatting Note
-
+## 📋 Usage & Formatting Note
 The parser relies on space-separated tokens to successfully identify terms. When prompted, ensure you input the equation using spaces between operators and numbers, like this:
-Plaintext
-
+```text
 2x + 5 = 10 - 3x
 
-### 📂 File Structure
-
-    src/eq1_g.c: The main source code file containing the parsing logic, memory handling, and math solver.
-
-    Makefile: Script to automate compilation.
-
-    README.md: Project documentation.
-
-
-### Un piccolo suggerimento per Git:
-Quando farai il commit per aggiungere questo file, puoi usare un messaggio in inglese per mantenere il repository coerente, ad esempio:
-```bash
-git add README.md
-git commit -m "Add English README documentation"
+## 📂 File Structure
+- `src/eq1_g.c`: The main source code file containing the parsing logic, memory handling, and math solver.
+- `Makefile`: Script to automate compilation.
+- `README.md`: Project documentation.
