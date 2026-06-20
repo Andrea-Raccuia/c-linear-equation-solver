@@ -20,28 +20,30 @@ To compile the project, open your terminal in the root directory and run:
 make
 
 This will compile the source code and generate an executable named risolutore.
-Execution
+
+### Execution
 
 Run the executable using the following command:
+
 Bash
 
 ./risolutore
 
-Cleaning Up
+### Cleaning Up
 
 To remove the generated executable and clean up your workspace, run:
 Bash
 
 make clean
 
-📋 Usage & Formatting Note
+### 📋 Usage & Formatting Note
 
 The parser relies on space-separated tokens to successfully identify terms. When prompted, ensure you input the equation using spaces between operators and numbers, like this:
 Plaintext
 
 2x + 5 = 10 - 3x
 
-📂 File Structure
+### 📂 File Structure
 
     src/eq1_g.c: The main source code file containing the parsing logic, memory handling, and math solver.
 
